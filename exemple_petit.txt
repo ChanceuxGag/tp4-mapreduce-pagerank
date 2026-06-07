@@ -1,0 +1,29 @@
+GRAPHE DU WEB (6 pages) - liste d'adjacence
+==================================================
+  Page 0  -->  [2, 3, 5]
+  Page 1  -->  [0, 3, 4, 5]
+  Page 2  -->  [1]
+  Page 3  -->  [0, 4]
+  Page 4  -->  [0, 5]
+  Page 5  -->  [4]
+
+Convergence atteinte en 33 iterations.
+
+SCORES DE PAGERANK (tries du plus important au moins important)
+==================================================
+  Page |     PageRank | % du total
+----------------------------------
+     4 |     0.280625 |     28.06%
+     5 |     0.224132 |     22.41%
+     0 |     0.209377 |     20.94%
+     3 |     0.104867 |     10.49%
+     1 |     0.096675 |      9.67%
+     2 |     0.084324 |      8.43%
+----------------------------------
+ TOTAL |     1.000000 |    100.00%
+
+VERIFICATION : les deux versions donnent le meme classement
+==================================================
+  Classique : [4, 5, 0, 3, 1, 2]
+  MapReduce : [4, 5, 0, 3, 1, 2]
+  Ecart numerique maximal entre les deux : 2.78e-17
